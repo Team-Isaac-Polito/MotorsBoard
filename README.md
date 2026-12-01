@@ -1,3 +1,9 @@
+> [!CAUTION]
+> **THIS REPOSITORY IS DEPRECATED AND ARCHIVED**  
+> This MotorsBoard firmware is no longer maintained. Active development of the Rese.Q MK2 motor firmware is taking place on the main board.
+>
+> 👉 **Find the active code here:** [Team-Isaac-Polito/STM32LowLevel](https://github.com/Team-Isaac-Polito/STM32LowLevel.git)
+
 # MotorsBoard
 This is the code for the first PCB developed by team Isaac to drive the traction motors of Rese.Q MK2. It is built around RP2040 and can control up to two DC motors with position and current feedback. More informations [here](https://docs.teamisaac.it/doc/brushed-motor-board-hYdcsDyAAj)
 
